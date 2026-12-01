@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Task Manager</h1>
+    <p>Student ID: <span id="student-id">73861</span></p>
+
+    <p id="status-message" role="status" aria-live="polite"></p>
+
+    <form id="task-form">
+      <label for="task-title">Title</label>
+      <input type="text" id="task-title" required>
+
+      <label for="task-description">Description</label>
+      <input type="text" id="task-description">
+
+      <div class="form-actions">
+        <button type="submit" id="task-submit">Add task</button>
+        <button type="button" id="task-cancel" hidden>Cancel edit</button>
+      </div>
+    </form>
+
+    <div id="task-list"></div>
+
+    <p><a id="contribution-link" href="contribution.html">Team contribution page</a></p>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
